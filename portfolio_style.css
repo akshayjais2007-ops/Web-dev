@@ -1,68 +1,186 @@
 * {
     box-sizing: border-box;
+}
+
+html {
     scroll-behavior: smooth;
 }
 
 body {
-    
-    
-    
-    color: #263238;
+    margin: 0;
+    background: rgba(255, 255, 255, 100);
+    color: #0e0506;
     font-family: Arial, sans-serif;
-    
-    scroll-behavior: smooth;
+    line-height: 1.5;
 }
 
-header {
-    
-    background: #263238;
-    color: rgb(248, 245, 245);
-    border-radius: 12px;
+img {
+    max-width: 100%;
+    display: block;
 }
 
-header h1 {
-    margin-bottom: 0;
+.site-header {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 18px;
+}
+
+.navbar {
+    top: 0; 
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    gap: 18px;
+    border-bottom: none;
+    padding: 20px 50px;
+    position:fixed;
+    backdrop-filter: blur(10px);
 }
 
 .navbar a {
-    margin-left: 18px;
-    color: rgb(246, 243, 243);
+    color: #0f0f0f;
+    gap: 8px;
     text-decoration: none;
+    font-weight: 700;
+    font-size: 1.05rem;
 }
 
 .navbar a:hover {
     text-decoration: underline;
 }
 
-section {
-    
-    background: rgb(255, 247, 248);
-    border-radius: 10px;
-    box-shadow: 0 4px 14px rgba(151, 144, 144, 0.5);
+.intro-banner {
+    background: #d24f27;
+    border: 4px solid #0a0a0a;
+    border-radius: 0 0 14px 14px;
+    padding: 18px 22px;
+    margin-bottom: 28px;
 }
 
-    .navbar a {
-        display: inline-block;
-        margin: 8px;
+.intro-banner h1 {
+    margin: 0;
+    font-size: clamp(2.4rem, 4vw, 4rem);
+    line-height: 1.1;
+    color: #0d1214;
+    font-weight: 800;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 18px 24px;
+}
+
+section {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    margin-bottom: 18px;
+    padding: 20px 18px;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 200px;
+    align-items: center;
+    gap: 24px;
+    padding: 8px 16px 18px;
+}
+
+.hero-copy h2,
+.about h2,
+.projects h2,
+.contact h2 {
+    margin: 0 0 14px;
+    font-size: clamp(2rem, 3vw, 2.6rem);
+    color: #7e1c1c;
+    font-weight: 800;
+}
+
+.hero-copy p,
+.about p,
+.contact p,
+.projects p {
+    margin: 0 0 10px;
+    font-size: 1.05rem;
+    color: #2b1d1d;
+}
+
+.profile-image {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    justify-self: end;
+    border: 4px solid rgba(0, 0, 0, 0.75);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.about,
+.contact,
+.projects {
+    padding: 16px 18px 18px;
+}
+
+.projects ul {
+    list-style: disc;
+    padding-left: 28px;
+    margin: 0;
+}
+
+.projects li {
+    margin-bottom: 18px;
+}
+
+.projects h3 {
+    margin: 0 0 8px;
+    font-size: 2rem;
+    color: #1c1c1c;
+}
+
+.link {
+    margin-top: 8px;
+}
+
+.projects a,
+.contact a {
+    color: #2d4ec9;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.projects a:hover,
+.contact a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background: #0b0b0b;
+    color: #f8f8f8;
+    text-align: center;
+    padding: 18px 16px;
+    margin-top: 16px;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
     }
 
     .profile-image {
-        float: none;
-        display: block;
-        margin: 20px auto;
+        justify-self: center;
     }
 
-body{
-    background-color: rgb(199, 175, 175);
-    color: rgb(100, 35, 35);
-    margin: 10px;
-    scroll-behavior: smooth;
-    box-sizing: border-box;
-}
-
-div.contact {
-    
-    color: rgb(0, 0, 0);
-    
-    
+    .projects h3 {
+        font-size: 1.6rem;
+    }
 }

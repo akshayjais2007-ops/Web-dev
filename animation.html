@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            height: 500px;
+            width: 500px;
+            background-color: slategray;
+            transform: translate(400px,-80px);
+            animation-name: container-rotator;
+            animation-duration: 5s;
+            animation-direction: alternate;
+            animation-fill-mode: forwards;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+            
+        }
+
+        .box {
+            height: 100px;
+            width: 100px;
+            background-color: hotpink;
+
+            animation-name: box-mover;
+            animation-duration: 5s;
+            animation-direction: alternate;
+            animation-fill-mode: forwards;
+            animation-timing-function: ease-in-out;
+            animation-iteration-count: infinite;
+
+        }
+
+        @keyframes box-mover {
+            20% {
+                transform: translateX(400px);
+            }
+
+            50% {
+                transform: translate(400px, 400px);
+                border-radius: 50%;
+            }
+
+            75% {
+                transform: translateY(400px);
+            }
+            100% {
+                background-color: red;
+            }
+
+        }
+        @keyframes container-rotator {
+            0% {
+                transform: rotate(0deg);
+            }
+            25% {
+                transform: rotate(90deg);
+            }
+            50% {
+                transform: rotate(180deg);
+                opacity: 0.5;
+            }
+            75% {
+                transform: rotate(270deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div class="container">
+        <div class="box"></div>
+    </div>
+
+
+</body>
+
+</html>

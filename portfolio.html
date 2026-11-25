@@ -3,68 +3,139 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Website</title>
+    <title>Akshay Jaiswal | Portfolio</title>
     <link rel="stylesheet" href="portfolio_style.css">
-    <header style="background-color: #000000; padding: 20px;">
-        <nav class= "navbar" style="text-align: right;">
-        
-        <a href="portfolio.html">Home</a> 
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-        <a href="https://www.linkedin.com/in/akshayjais" target="_blank">LinkedIn</a>
-    </nav>
-        <h1>Welcome To My Portfolio</h1>
-    </header>
 </head>
- <body>
-    <img src="./🕸🕷✨.jpeg" height="200" alt="Profile Picture" class="profile-image" style="width: 200px; border-radius: 50%; float:right; margin-right: 40px;">
-    <section class="hero">
-        <h2>Hi, I'm Akshay</h2>
-        <p>Welcome to my portfolio website. Here you can find information about me, my projects, and how to contact me.</p>
-        <p>Feel free to explore and learn more about my work!</p>
-        <p>A frontend developer with a passion for creating beautiful and functional web experiences.</p>
-    </section>
-    
-   <section class="about" id="about">
-        <h2 style="text-decoration: underline;" >About Me</h2>
-        <p>I am a frontend developer with experience in HTML, CSS, and JavaScript. I enjoy building responsive and user-friendly websites that provide a great user experience.</p>
-        <p>In my free time, I like to explore new web technologies and work on personal projects to enhance my skills.</p>
-    </section> 
-    
-    <section class="projects">
-        <h2 style="text-decoration: underline;">My Projects</h2>
+<body>
+    <header class="site-header">
+         
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <a href="https://www.linkedin.com/in/akshayjais" target="_blank" rel="noreferrer">LinkedIn</a>
+        </nav>
+        
+        
+            <h1>Welcome To My Portfolio</h1>
+        
+       
+    </header>
+
+    <main class="container">
+        <section class="hero" id="home">
+            <div class="hero-copy">
+                <h2>Hi, I'm Akshay</h2>
+                <p>Welcome to my portfolio website. Here you can find information about me, my projects, and how to contact me.</p>
+                <p>Feel free to explore and learn more about my work!</p>
+                <p>A frontend developer with a passion for creating beautiful and functional web experiences.</p>
+            </div>
+
+            <img src="./🕸🕷✨.jpeg" alt="Profile Picture" class="profile-image">
+        </section>
+
+        <section class="about" id="about">
+            <h2>About Me</h2>
+            <p>I am a frontend developer with experience in HTML, CSS, and JavaScript. I enjoy building responsive and user-friendly websites that provide a great user experience.</p>
+            <p>In my free time, I like to explore new web technologies and work on personal projects to enhance my skills.</p>
+            <p>My goal is to continuously improve my development skills and contribute to meaningful projects that make a positive impact.</p>  
+            <p>Feel free to check out my projects below and connect with me if you have any questions or opportunities!</p>
+            <p>Technologies I work with: HTML, CSS, JavaScript, React, and more.</p>
+        
+        </section>
+
+        <section class="skills">
+            <h2 style="color: #7e1c1c; text-decoration: underline;">My Skills</h2>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React.js</li>
+                <li>Responsive Web Design</li>
+                <li>Version Control (Git)</li>
+                <li>Basic UI/UX Design Principles</li>
+            </ul>
+        </section>
+        
+        
+        
+        <section class="projects">
+            <h2>My Projects</h2>
             <ul>
                 <li>
-                    <h3>Project 1</h3>
-                    <p>Description of Project 1.</p>
-                    <p>Technologies used: HTML, CSS, JavaScript</p>
-                    <p>Link: <a href="https://github.com/akshayjaiswal07/project1" target="_blank">View Project</a></p>
+                    <h3 style="text-decoration: underline;">Project 1 : Chess Master</h3>
+                    <p>Here is a brief description of the Chess Master project.</p>
+                    <p>Technologies used: HTML, CSS, JavaScript</p> 
+                    <p>Core Rules & Gameplay of Chess Master</p>
+
+                    <p>
+                      <ul>
+                        <li>Objective: Checkmate your opponent's king by trapping it in a position where escape or capture prevention is impossible.</li>
+                        <li> The Pieces: Each of the 16 pieces per player—pawns, knights, bishops, rooks, queens, and the king—has unique movement and capture rules.</li>
+                        <li> Key Tactics: Advanced play relies on strategic maneuvering, board control, castling, en passant captures, pawn promotion, and long-term planning.</li>
+                        <li> Digital Features: Modern versions include AI difficulty tiers, move hints, real-time online multiplayer, puzzle challenges, and match analysis.</li>
+                    
+                    </ul> 
+                    </p>
+                    <p>Note: This project is hosted on a free hosting platform, so it may take some time to load.</p>
+                    <p class="link">Link: <a href="https://chessmaster.ai.studio/" target="_blank" rel="noreferrer">View Project</a></p>
                 </li>
                 <li>
-                    <h3>Project 2</h3>
+                    <h3 style="text-decoration: underline;">Project 2 : Hostel Connect</h3>
                     <p>Description of Project 2.</p>
                     <p>Technologies used: HTML, CSS, JavaScript</p>
-                    <p>Link: <a href="https://github.com/akshayjaiswal07/project2" target="_blank">View Project</a></p>
+        
+                    <ul>
+                        <li>Horizon Hostel Connect is a role-based web app that puts everyday hostel needs in one place for students, staff, and wardens. It covers maintenance requests, mess feedback, notices, laundry booking, lost & found, housekeeping, and emergency SOS.</li>
+                        <li>Full description : Hostel operations often run on scattered group chats and paper registers, so complaints get lost and nobody knows their status. Horizon Hostel Connect replaces that with one platform. Each user signs in with Google and gets a dashboard for their role.</li>
+                        <li>What it does Maintenance: Students report issues and track them live through Reported → Assigned → In Progress → Resolved. Staff get an assigned work queue, and the warden assigns complaints.
+                            Mess & Dining: A weekly menu with one-tap emoji ratings (Loved it / Okay / Disliked), optional notes, and polls on menu changes. The warden sees satisfaction trends.
+                            Notices: Categorized announcements with urgent and pinned priorities.
+                            Lost & Found: Post lost or found items, search and filter them, and mark them claimed.
+                            Laundry: Book washer slots across a rolling 3-day window.
+                            Housekeeping: Send a quick free-text request straight to the housekeeping staff.
+                            Emergency SOS: Always visible in the sidebar, with live alerts on the warden's console.
+                            Role-based Home screens: Students see today's meal and their open items. The warden gets a "Hostel Pulse" overview with a live activity feed.</li>
+                            <li>Design: Minimal, with light and dark themes, a collapsible sidebar, an animated splash screen, and a 3D-tilt logo. <br>
+                                 Tech: React + TypeScript, Firebase (Google sign-in, real-time sync), built with Google AI Studio.
+                            </li>
+                    </ul>
+                    <p class="link">Link: <a href="https://hostel-connect-2.ai.studio/" target="_blank" rel="noreferrer">View Project</a></p>
                 </li>
                 <li>
-                    <h3>Project 3</h3>
-                    <p>Description of Project 3.</p>
-                    <p>Technologies used: HTML, CSS, JavaScript</p>
-                    <p>Link: <a href="https://github.com/akshayjaiswal07/project3" target="_blank">View Project</a></p>
+                    <h3 style="text-decoration: underline;">Project 3 : Supermario</h3>
+                    <p>A simple implementation of the classic Super Mario game using HTML, CSS, and JavaScript.</p>
+                    <p></p>
+                    <p class="link">Link: <a href="https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fhostel-connect-2.ai.studio&urlhash=ae8h&mt=vhwrgEQqEtV_dND-xbvOVvPFX1jdHj1CKFYM9fqEqr776eVrPT-_fllKYN1QnAF9Ma7a5aIaHpxGYB_ZuZHNC8PiwEWf4ZMuxzcRt7aRlf3tw30q51wtp8Mu_Ms&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BGPrs2kgkRA%2BVa%2FqmxPnADg%3D%3D" target="_blank" rel="noreferrer">View Project</a></p>
                 </li>
-            </ul> 
-    </section>
-    
-   <div class="contact" id="contact">
-        <h2 style="text-decoration: underline;">Contact Me</h2>
-        <p>If you would like to get in touch with me, please feel free to reach out via email or connect with me on LinkedIn.</p>
-        <p>Email: <a href="mailto:akshayjaiswal07@gmail.com">akshayjaiswal07@gmail.com</a></p>
-        <p>LinkedIn: <a href="https://www.linkedin.com/in/akshayjais" target="_blank">https://www.linkedin.com/in/akshayjais</a></p>
-    </div>      
+            </ul>
+        </section>
 
-    <footer style="background-color: #000000; color: #ffffff; padding: 1px; text-align: center;">
+        <section class="contact" id="contact">
+            <h2>Contact Me</h2>
+            <p>If you would like to get in touch with me, please feel free to reach out via email or connect with me on LinkedIn.</p>
+            <p>Email: <a href="mailto:akshayjaiswal07@gmail.com">akshayjaiswal07@gmail.com</a></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/akshayjais" target="_blank" rel="noreferrer">https://www.linkedin.com/in/akshayjais</a></p>
+            <p>Phone: +91 1234567890</p>
+            <p>Address: 123 Main Street, City, Country</p>
+            <p>Alternatively, you can fill out the contact form below and I will get back to you as soon as possible.</p>
+            <form action="mailto:akshayjaiswal07@gmail.com" method="post" enctype="text/plain">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="2" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
         <p>&copy; 2026 Akshay Jaiswal. All rights reserved.</p>
     </footer>
-
 </body>
 </html>

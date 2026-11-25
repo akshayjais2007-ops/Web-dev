@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4f7fb">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="page">
+        <section class="calculator" aria-labelledby="calculator-title">
+            <header class="calculator__header">
+                <span class="eyebrow">MATH MADE SIMPLE</span>
+                <h1 id="calculator-title">Quick calculator</h1>
+                <p>Enter two numbers, choose what to do, and get your answer.</p>
+            </header>
+
+            <form id="calculatorForm">
+                <div class="number-fields">
+                    <div class="field">
+                        <label for="inputOne">First number</label>
+                        <input type="number" step="any" required placeholder="e.g. 24" id="inputOne">
+                    </div>
+                    <div class="field">
+                        <label for="inputTwo">Second number</label>
+                        <input type="number" step="any" required placeholder="e.g. 6" id="inputTwo">
+                    </div>
+                </div>
+
+                <fieldset class="operation-field">
+                    <legend>Choose an operation</legend>
+                    <div class="operations">
+                        <button class="operation-button" type="button" data-operator="+" aria-label="Add" aria-pressed="false">+</button>
+                        <button class="operation-button" type="button" data-operator="-" aria-label="Subtract" aria-pressed="false">−</button>
+                        <button class="operation-button" type="button" data-operator="*" aria-label="Multiply" aria-pressed="false">×</button>
+                        <button class="operation-button" type="button" data-operator="/" aria-label="Divide" aria-pressed="false">÷</button>
+                    </div>
+                </fieldset>
+
+                <button class="calculate-button" type="submit">Calculate <span aria-hidden="true">→</span></button>
+            </form>
+
+            <section class="result" aria-label="Calculation result">
+                <span class="result__label">YOUR ANSWER</span>
+                <p id="output" aria-live="polite" aria-atomic="true">Choose an operation to get started.</p>
+            </section>
+        </section>
+        <p class="page-note">A simple space to work it out, one step at a time.</p>
+    </main>
+</body>
+</html>
